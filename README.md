@@ -216,7 +216,7 @@ node scripts/build-demo.mjs /tmp/hono
 - **解析器与边界测试**：numstat 重命名记法、二进制、异常提交信息、时间偏移、中文 commit fallback、0 次提交仓库、只有一次提交的仓库。
 - **离线模板安全测试**：内联脚本注入、标题转义、CSP、no-script 内容、JSON 往返。
 - **Chromium 端到端**：用假语音引擎驱动播放器状态机；校验图表切换、复制、抽屉、夜间主题、海报 PNG 尺寸（1080 × 1350）、桌面/移动端零横向溢出、零外部请求；官网检查真实 MP3 预告、章节切换与键盘导航。
-- **可复现的流水线**：`pnpm check`、`pnpm build:all`、`pnpm test:browser` 覆盖全部检查；[`docs/automation/ci.yml`](docs/automation/ci.yml) 提供等价的 GitHub Actions 模板（复制到 `.github/workflows/ci.yml` 并赋予 `workflow` 权限即可启用）。线上官网由 Pages 的 branch source 从 `main` 的 `/site-dist` 目录发布，`pnpm pages:stage` 一键更新。
+- **可复现的流水线**：`pnpm check`、`pnpm build:all`、`pnpm test:browser` 覆盖全部检查；[`docs/automation/ci.yml`](docs/automation/ci.yml) 提供等价的 GitHub Actions 模板（复制到 `.github/workflows/ci.yml` 并赋予 `workflow` 权限即可启用）。线上官网由 Pages 的 branch source 从 `gh-pages` 分支根目录发布，`pnpm pages:stage && pnpm pages:publish` 一键更新。
 
 ## 样片与素材说明
 

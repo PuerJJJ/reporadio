@@ -163,7 +163,7 @@ RepoRadio 的目标不是「再做一个统计面板」，而是把 Git 历史�
 - 首屏右侧的票面与播控使用真实的 `audio/reporadio-trailer.mp3`（48 秒，静态预渲染），点击后是真实 `<audio>` 播放状态，进度、波形、时间均由 `timeupdate` 驱动。
 - 「成片」区域的两张图都是真实产物：由样片页面点击「保存海报」导出的 PNG，以及成片夜间模式的 Chromium 截图。
 - `scripts/build-demo.mjs` 用本地 Hono 克隆刷新 `demo/`、`site/src/demo-report.json`、`site/public/demo/`；样片数字在官网写死了若干处（3,063、396、139、135 等），刷新仓库快照时需要同步修改 `site/src/App.tsx`。这是为了让首屏零运行时请求、SEO 文本真实可读，而不是在客户端动态分析仓库。
-- 部署：GitHub Pages 采用 branch source，从 `main` 分支的 `/site-dist` 目录发布。`scripts/stage-pages.mjs` 把 `site/dist` 复制到 `site-dist/` 并写入 `.nojekyll`，`site/dist` 本身保持被忽略。`base: "./"` 让所有资源使用相对路径，Pages 子路径与本地静态服务器都能工作。
+- 部署：GitHub Pages 采用 branch source，从独立的 `gh-pages` 分支根目录发布。`pnpm pages:stage`（`scripts/stage-pages.mjs`）把 `site/dist` 复制到 `site-dist/` 并写入 `.nojekyll`，`site/dist` 本身保持被忽略；`pnpm pages:publish`（`scripts/publish-pages.mjs`）在临时 orphan 仓库里生成单提交并推到 `gh-pages`，`site-dist/` 同步保存在 `main` 中便于核对。`base: "./"` 让所有资源使用相对路径，Pages 子路径与本地静态服务器都能工作。
 
 ## 8. 质量策略
 

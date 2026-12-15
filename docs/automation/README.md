@@ -16,11 +16,12 @@ git add .github/workflows/ci.yml && git commit -m "ci: enable verification workf
 
 ## GitHub Pages
 
-线上站点从 `main` 分支的 `/site-dist` 目录直接发布（Pages 的 branch source），无需 Actions。更新站点：
+线上站点从独立的 `gh-pages` 分支根目录发布（Pages 的 branch source，`/.nojekyll` 已包含）。`site-dist/` 同时保存在 `main` 中，方便核对每次发布的内容。更新站点：
 
 ```bash
-pnpm run pages:stage   # build:site + 复制到 site-dist/ + 写入 .nojekyll
+pnpm run pages:stage     # build:site + 复制到 site-dist/ + 写入 .nojekyll
+pnpm run pages:publish   # 用临时 orphan 仓库把 site-dist/ 推到 gh-pages（生成分支单提交、force-push）
 git add site-dist && git commit -m "chore: refresh GitHub Pages artifact" && git push
 ```
 
-如果以后改用 Actions 部署，可把 Pages 的 Source 切到 GitHub Actions 并提交一个上传 `site/dist` 的工作流。
+`pages:publish` 需要已配置好的 Git 凭据（本机 `gh auth setup-git` 即可）；它不会改写 `main` 历史。若以后改用 Actions 部署，可把 Pages 的 Source 切到 GitHub Actions 并提交一个上传 `site/dist` 的工作流。

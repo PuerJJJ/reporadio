@@ -84,7 +84,7 @@ pnpm test:browser
 2. `pnpm check && pnpm build:all && pnpm test:browser`。
 3. 如果 Hono 样片数据或当前版本有变化：`node scripts/build-demo.mjs /path/to/hono` 并同步官网写死的数字与截图。
 4. `git commit`、打 tag、推送、创建 Release；上传 `npm pack` 生成的 tarball。
-5. 如改了官网或样片：`pnpm pages:stage`，提交更新后的 `site-dist/`，等待 Pages 从 `main` 的 `/site-dist` 发布，再确认线上官网与样片可访问。
+5. 如改了官网或样片：`pnpm pages:stage && pnpm pages:publish`，提交更新后的 `site-dist/`，等待 Pages 从 `gh-pages` 分支根目录发布，再确认线上官网与样片可访问。
 6. 在具有 `workflow` 权限的环境中，启用 `docs/automation/ci.yml` 作为 PR 检查。
 
 ## 行为准则
