@@ -18,7 +18,7 @@
 - 防御式 Git 解析：重命名归一、二进制文件、带时区日期、标签、裸仓库、合并提交、空仓库与非仓库友好错误。
 - 数据降噪：显示名合并作者且不输出邮箱；语言地形排除资产、锁文件、压缩产物与未知扩展；热区/同框排除锁文件与生成物。
 - 项目官网与 Hono 真实样片：可交互章节切换、真实 48 秒预告音频、真实海报与夜间模式截图、可复制的 GitHub 安装命令。
-- 42 项 Vitest 单元/集成断言 + Chromium 端到端验收脚本；GitHub Actions CI 与 GitHub Pages 自动部署工作流。
+- 42 项 Vitest 单元/集成测试 + Chromium 端到端验收脚本；`docs/automation/ci.yml` 提供 GitHub Actions 验证模板，GitHub Pages 由 `main` 的 `/site-dist` 目录直接发布。
 - 文档：中文 README、英文概览、工程拆解、数据口径、贡献指南、安全策略、行为准则。
 
 ### Known limitations

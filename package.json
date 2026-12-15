@@ -48,6 +48,7 @@
     "build:cli": "tsup",
     "build:site": "pnpm --filter @reporadio/site build",
     "build:all": "pnpm run build && pnpm run build:site",
+    "pages:stage": "pnpm run build:site && node scripts/stage-pages.mjs",
     "dev:site": "pnpm --filter @reporadio/site dev",
     "typecheck": "tsc --noEmit",
     "typecheck:site": "tsc -p site/tsconfig.json --noEmit",

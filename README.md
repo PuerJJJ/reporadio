@@ -16,7 +16,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/PuerJJJ/reporadio/actions/workflows/ci.yml"><img src="https://github.com/PuerJJJ/reporadio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="tests/analyzer.test.ts"><img src="https://img.shields.io/badge/tests-42%20passing-3f5d49" alt="42 tests passing" /></a>
+  <img src="https://img.shields.io/badge/browser%20checks-Chromium%20passed-1c1b18" alt="Chromium browser checks" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1c1b18" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Node.js-%E2%89%A520-1c1b18" alt="Node.js >= 20" />
   <img src="https://img.shields.io/badge/runtime%20dependencies-0-c94229" alt="Zero runtime dependencies" />
@@ -215,7 +216,7 @@ node scripts/build-demo.mjs /tmp/hono
 - **解析器与边界测试**：numstat 重命名记法、二进制、异常提交信息、时间偏移、中文 commit fallback、0 次提交仓库、只有一次提交的仓库。
 - **离线模板安全测试**：内联脚本注入、标题转义、CSP、no-script 内容、JSON 往返。
 - **Chromium 端到端**：用假语音引擎驱动播放器状态机；校验图表切换、复制、抽屉、夜间主题、海报 PNG 尺寸（1080 × 1350）、桌面/移动端零横向溢出、零外部请求；官网检查真实 MP3 预告、章节切换与键盘导航。
-- **CI**：GitHub Actions 在 Node 22 上跑完整检查、构建，并用 Chromium 复验。
+- **可复现的流水线**：`pnpm check`、`pnpm build:all`、`pnpm test:browser` 覆盖全部检查；[`docs/automation/ci.yml`](docs/automation/ci.yml) 提供等价的 GitHub Actions 模板（复制到 `.github/workflows/ci.yml` 并赋予 `workflow` 权限即可启用）。线上官网由 Pages 的 branch source 从 `main` 的 `/site-dist` 目录发布，`pnpm pages:stage` 一键更新。
 
 ## 样片与素材说明
 

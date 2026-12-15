@@ -163,13 +163,13 @@ RepoRadio 的目标不是「再做一个统计面板」，而是把 Git 历史�
 - 首屏右侧的票面与播控使用真实的 `audio/reporadio-trailer.mp3`（48 秒，静态预渲染），点击后是真实 `<audio>` 播放状态，进度、波形、时间均由 `timeupdate` 驱动。
 - 「成片」区域的两张图都是真实产物：由样片页面点击「保存海报」导出的 PNG，以及成片夜间模式的 Chromium 截图。
 - `scripts/build-demo.mjs` 用本地 Hono 克隆刷新 `demo/`、`site/src/demo-report.json`、`site/public/demo/`；样片数字在官网写死了若干处（3,063、396、139、135 等），刷新仓库快照时需要同步修改 `site/src/App.tsx`。这是为了让首屏零运行时请求、SEO 文本真实可读，而不是在客户端动态分析仓库。
-- 部署：GitHub Actions 的 `pages.yml` 在 push main 时构建并上传 `site/dist`。`base: "./"` 让所有资源用相对路径，Pages 子路径与本地静态服务器都能工作。
+- 部署：GitHub Pages 采用 branch source，从 `main` 分支的 `/site-dist` 目录发布。`scripts/stage-pages.mjs` 把 `site/dist` 复制到 `site-dist/` 并写入 `.nojekyll`，`site/dist` 本身保持被忽略。`base: "./"` 让所有资源使用相对路径，Pages 子路径与本地静态服务器都能工作。
 
 ## 8. 质量策略
 
 - **单元与集成（Vitest）**：42+ 断言分布在 `tests/analyzer.test.ts`、`tests/parsers.test.ts`、`tests/html.test.ts`，覆盖真实 Git 夹具（合并、重命名、裸仓库、多邮箱同名、锁文件噪声）、解析器边界、时间辅助、旁白与 HTML 安全。
 - **浏览器验收（Playwright + Chromium）**：`scripts/test-browser.mjs` 从零建仓库 → 跑 CLI → 打开 file:// HTML，用假 `speechSynthesis` 驱动「播放→暂停→继续→句子前进→下一幕」，再验图表切换、复制摘要、抽屉、主题、海报 PNG、移动端零溢出、零外部请求；随后起本地静态服务器验收官网 tabs、键盘、复制、真实音频播放、真实图片与演示链接。
-- **CI**：`ci.yml` 在 Node 22 + pnpm 10 上跑 `pnpm check`、`pnpm build:all`、安装 Chromium 后跑 `pnpm test:browser`。
+- **自动化**：`docs/automation/ci.yml` 是等价于本地三件套的 GitHub Actions 模板（Node 22 + pnpm 10：`pnpm check` → `pnpm build:all` → 安装 Chromium → `pnpm test:browser`）。当前发布 token 不含 `workflow` scope，模板尚未放入 `.github/workflows/`；启用方法见 [`docs/automation/README.md`](automation/README.md)。
 
 ## 9. 扩展点
 
