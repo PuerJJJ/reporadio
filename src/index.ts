@@ -1,0 +1,10 @@
+export { analyzeRawRepo, analyzeRepository, classifyCommit } from "./core/analyzer.js";
+export { RepoRadioError } from "./core/errors.js";
+export { renderReportHtml, serializeForInlineScript } from "./core/html.js";
+export type { ReportAssets } from "./core/html.js";
+export { loadReportAssets } from "./core/assets.js";
+export { renderSummaryMarkdown, renderTranscriptMarkdown } from "./core/markdown.js";
+export { buildNarrative } from "./core/narrative.js";
+export { readRepository, resolveRepository } from "./core/git.js";
+export { VERSION } from "./core/meta.js";
+export type * from "./core/types.js";

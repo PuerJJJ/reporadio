@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题（私密报告）
+    url: https://github.com/PuerJJJ/reporadio/security/advisories/new
+    about: 请勿把漏洞细节、利用载荷或私有仓库数据发在公开 Issue 里。
+  - name: 查看 Hono 完整样片
+    url: https://puerjjj.github.io/reporadio/demo/
+    about: 在报告问题前，可以先对照线上样片的行为。

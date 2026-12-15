@@ -1,0 +1,1299 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "reporadio",
+    "version": "0.1.0"
+  },
+  "generatedAt": "2026-12-15T00:27:30.718Z",
+  "options": {
+    "maxCommits": 4000
+  },
+  "repo": {
+    "name": "Hono",
+    "head": "aa9467bcdbb4fc82e2b94c12d6d7cf2692c432d6",
+    "headShort": "aa9467b",
+    "branch": "main",
+    "source": "https://github.com/honojs/hono",
+    "firstCommitAt": "2021-12-15T04:26:22+09:00",
+    "lastCommitAt": "2026-12-14T17:46:56+09:00",
+    "firstDateLabel": "2021年12月15日",
+    "lastDateLabel": "2026年12月14日",
+    "ageDays": 1825,
+    "ageLabel": "5 年",
+    "timezoneLabel": "UTC+09:00",
+    "timezoneOffsetMinutes": 540,
+    "totalCommits": 3063,
+    "commitsAnalyzed": 3063,
+    "truncated": false,
+    "insertions": 262974,
+    "deletions": 148543,
+    "filesTouched": 1339,
+    "trackedFiles": 559,
+    "activeDays": 958,
+    "tags": [
+      {
+        "name": "@hono/deno@1.0.5",
+        "date": "2026-12-14T17:46:56+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "@hono/ant@1.0.1",
+        "date": "2026-12-14T17:35:05+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "@hono/deno@1.0.4",
+        "date": "2026-12-14T17:35:02+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "@hono/bun@1.0.2",
+        "date": "2026-12-14T17:34:58+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "v4.13.27",
+        "date": "2026-12-14T17:28:11+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "v5.0.3",
+        "date": "2026-12-14T17:27:11+09:00",
+        "dateLabel": "2026年12月14日"
+      },
+      {
+        "name": "v5.0.2",
+        "date": "2026-12-12T22:26:19+09:00",
+        "dateLabel": "2026年12月12日"
+      },
+      {
+        "name": "v4.13.26",
+        "date": "2026-12-12T22:14:48+09:00",
+        "dateLabel": "2026年12月12日"
+      },
+      {
+        "name": "v4.13.25",
+        "date": "2026-12-12T22:03:04+09:00",
+        "dateLabel": "2026年12月12日"
+      },
+      {
+        "name": "@hono/lambda-edge@1.0.3",
+        "date": "2026-12-12T21:59:25+09:00",
+        "dateLabel": "2026年12月12日"
+      },
+      {
+        "name": "@hono/aws-lambda@1.0.3",
+        "date": "2026-12-12T21:59:21+09:00",
+        "dateLabel": "2026年12月12日"
+      },
+      {
+        "name": "v5.0.1",
+        "date": "2026-12-10T16:07:37+09:00",
+        "dateLabel": "2026年12月10日"
+      }
+    ]
+  },
+  "initialCommit": {
+    "sha": "4a68b0d8d76ddc0691dc82fe27834c7c48390ccd",
+    "shortSha": "4a68b0d8",
+    "date": "2021-12-15T04:26:22+09:00",
+    "dateLabel": "2021年12月15日",
+    "author": "Yusuke Wada",
+    "subject": "Initial commit",
+    "body": "",
+    "insertions": 147,
+    "deletions": 0,
+    "files": 3,
+    "isInitial": true
+  },
+  "highlights": [
+    {
+      "sha": "1b2a4c0800ea3692250d577f72031de90f9ff672",
+      "shortSha": "1b2a4c08",
+      "date": "2024-05-24T17:47:28+09:00",
+      "dateLabel": "2024年5月24日",
+      "author": "Yusuke Wada",
+      "subject": "feat(jsr): support JSR (#2662)",
+      "body": "* feat(jsr): reduce slow types (#2369)\n\n* feat(jsr): reduce slow types\n\n* fix: use allow function\n\n* chore: format code\n\n* chore: denoify\n\n* add `deno.json`\n\n* add `jsr-dry-run` command for CI\n\n* don't put `JSX` on `global`\n\n* fix test settings for deno\n\n* don't use `dynamicClass`\n\n* don't declare `ExecutionContext` in `global`\n\n* goodbye denoify\n\n* exports `./middleware`\n\n* exports `./helper`\n\n* exports each helper and middleware\n\n* remove the `awslambda` implementation which is not enough\n\n* feat(jsr): remove helper.ts and middleware.ts (#2667)\n\n* feat(jsr): remove helper.ts and middleware.ts\n\n* fix: fix test\n\n* dont' use `SuperClass`\n\nCo-authored-by: Taku Amano <taku@taaas.jp>\n\n* feat(jsr): delete `mod.ts` (#2669)\n\n* rename `deno.json` to `jsr.json`\n\n* lint\n\n* remove slow type in lambda",
+      "insertions": 1065,
+      "deletions": 15671,
+      "files": 216,
+      "isInitial": false
+    },
+    {
+      "sha": "535ae553fd32db848381db8f40d832c4a4f61ecb",
+      "shortSha": "535ae553",
+      "date": "2026-09-24T10:37:37+09:00",
+      "dateLabel": "2026年9月24日",
+      "author": "Yusuke Wada",
+      "subject": "chore: migrate the package manager from bun to pnpm (#5433)",
+      "body": "* chore: migrate the package manager from bun to pnpm\n\n* `allowBuilds: false`\n\n* remove the glob\n\n* update documents",
+      "insertions": 10269,
+      "deletions": 2384,
+      "files": 13,
+      "isInitial": false
+    }
+  ],
+  "timeline": {
+    "unit": "month",
+    "unitLabel": "每月",
+    "buckets": [
+      {
+        "key": "month-1638316800000",
+        "label": "12月",
+        "fullLabel": "2021年12月",
+        "commits": 63,
+        "insertions": 12018,
+        "deletions": 6452,
+        "authors": 2
+      },
+      {
+        "key": "month-1640995200000",
+        "label": "1月",
+        "fullLabel": "2022年1月",
+        "commits": 89,
+        "insertions": 18415,
+        "deletions": 14491,
+        "authors": 3
+      },
+      {
+        "key": "month-1643673600000",
+        "label": "2月",
+        "fullLabel": "2022年2月",
+        "commits": 67,
+        "insertions": 2536,
+        "deletions": 1452,
+        "authors": 3
+      },
+      {
+        "key": "month-1646092800000",
+        "label": "3月",
+        "fullLabel": "2022年3月",
+        "commits": 33,
+        "insertions": 2161,
+        "deletions": 376,
+        "authors": 3
+      },
+      {
+        "key": "month-1648771200000",
+        "label": "4月",
+        "fullLabel": "2022年4月",
+        "commits": 43,
+        "insertions": 2828,
+        "deletions": 2628,
+        "authors": 2
+      },
+      {
+        "key": "month-1651363200000",
+        "label": "5月",
+        "fullLabel": "2022年5月",
+        "commits": 94,
+        "insertions": 4443,
+        "deletions": 2669,
+        "authors": 6
+      },
+      {
+        "key": "month-1654041600000",
+        "label": "6月",
+        "fullLabel": "2022年6月",
+        "commits": 43,
+        "insertions": 2207,
+        "deletions": 1066,
+        "authors": 7
+      },
+      {
+        "key": "month-1656633600000",
+        "label": "7月",
+        "fullLabel": "2022年7月",
+        "commits": 94,
+        "insertions": 14829,
+        "deletions": 10410,
+        "authors": 9
+      },
+      {
+        "key": "month-1659312000000",
+        "label": "8月",
+        "fullLabel": "2022年8月",
+        "commits": 43,
+        "insertions": 1750,
+        "deletions": 1074,
+        "authors": 4
+      },
+      {
+        "key": "month-1661990400000",
+        "label": "9月",
+        "fullLabel": "2022年9月",
+        "commits": 53,
+        "insertions": 6803,
+        "deletions": 4193,
+        "authors": 6
+      },
+      {
+        "key": "month-1664582400000",
+        "label": "10月",
+        "fullLabel": "2022年10月",
+        "commits": 33,
+        "insertions": 3207,
+        "deletions": 1166,
+        "authors": 6
+      },
+      {
+        "key": "month-1667260800000",
+        "label": "11月",
+        "fullLabel": "2022年11月",
+        "commits": 43,
+        "insertions": 1695,
+        "deletions": 832,
+        "authors": 6
+      },
+      {
+        "key": "month-1669852800000",
+        "label": "12月",
+        "fullLabel": "2022年12月",
+        "commits": 37,
+        "insertions": 3250,
+        "deletions": 5153,
+        "authors": 10
+      },
+      {
+        "key": "month-1672531200000",
+        "label": "1月",
+        "fullLabel": "2023年1月",
+        "commits": 62,
+        "insertions": 4353,
+        "deletions": 1801,
+        "authors": 7
+      },
+      {
+        "key": "month-1675209600000",
+        "label": "2月",
+        "fullLabel": "2023年2月",
+        "commits": 77,
+        "insertions": 4332,
+        "deletions": 2467,
+        "authors": 9
+      },
+      {
+        "key": "month-1677628800000",
+        "label": "3月",
+        "fullLabel": "2023年3月",
+        "commits": 57,
+        "insertions": 3799,
+        "deletions": 1219,
+        "authors": 5
+      },
+      {
+        "key": "month-1680307200000",
+        "label": "4月",
+        "fullLabel": "2023年4月",
+        "commits": 12,
+        "insertions": 2739,
+        "deletions": 1047,
+        "authors": 2
+      },
+      {
+        "key": "month-1682899200000",
+        "label": "5月",
+        "fullLabel": "2023年5月",
+        "commits": 63,
+        "insertions": 2282,
+        "deletions": 843,
+        "authors": 9
+      },
+      {
+        "key": "month-1685577600000",
+        "label": "6月",
+        "fullLabel": "2023年6月",
+        "commits": 26,
+        "insertions": 746,
+        "deletions": 458,
+        "authors": 9
+      },
+      {
+        "key": "month-1688169600000",
+        "label": "7月",
+        "fullLabel": "2023年7月",
+        "commits": 35,
+        "insertions": 2406,
+        "deletions": 558,
+        "authors": 12
+      },
+      {
+        "key": "month-1690848000000",
+        "label": "8月",
+        "fullLabel": "2023年8月",
+        "commits": 70,
+        "insertions": 2965,
+        "deletions": 1066,
+        "authors": 12
+      },
+      {
+        "key": "month-1693526400000",
+        "label": "9月",
+        "fullLabel": "2023年9月",
+        "commits": 69,
+        "insertions": 4557,
+        "deletions": 2186,
+        "authors": 17
+      },
+      {
+        "key": "month-1696118400000",
+        "label": "10月",
+        "fullLabel": "2023年10月",
+        "commits": 57,
+        "insertions": 4923,
+        "deletions": 2848,
+        "authors": 10
+      },
+      {
+        "key": "month-1698796800000",
+        "label": "11月",
+        "fullLabel": "2023年11月",
+        "commits": 47,
+        "insertions": 7402,
+        "deletions": 992,
+        "authors": 9
+      },
+      {
+        "key": "month-1701388800000",
+        "label": "12月",
+        "fullLabel": "2023年12月",
+        "commits": 58,
+        "insertions": 4546,
+        "deletions": 4467,
+        "authors": 9
+      },
+      {
+        "key": "month-1704067200000",
+        "label": "1月",
+        "fullLabel": "2024年1月",
+        "commits": 139,
+        "insertions": 17874,
+        "deletions": 9041,
+        "authors": 18
+      },
+      {
+        "key": "month-1706745600000",
+        "label": "2月",
+        "fullLabel": "2024年2月",
+        "commits": 77,
+        "insertions": 6739,
+        "deletions": 3893,
+        "authors": 13
+      },
+      {
+        "key": "month-1709251200000",
+        "label": "3月",
+        "fullLabel": "2024年3月",
+        "commits": 70,
+        "insertions": 6502,
+        "deletions": 3178,
+        "authors": 16
+      },
+      {
+        "key": "month-1711929600000",
+        "label": "4月",
+        "fullLabel": "2024年4月",
+        "commits": 50,
+        "insertions": 3359,
+        "deletions": 856,
+        "authors": 18
+      },
+      {
+        "key": "month-1714521600000",
+        "label": "5月",
+        "fullLabel": "2024年5月",
+        "commits": 131,
+        "insertions": 8960,
+        "deletions": 17753,
+        "authors": 30
+      },
+      {
+        "key": "month-1717200000000",
+        "label": "6月",
+        "fullLabel": "2024年6月",
+        "commits": 85,
+        "insertions": 5976,
+        "deletions": 1000,
+        "authors": 21
+      },
+      {
+        "key": "month-1719792000000",
+        "label": "7月",
+        "fullLabel": "2024年7月",
+        "commits": 64,
+        "insertions": 5590,
+        "deletions": 1301,
+        "authors": 18
+      },
+      {
+        "key": "month-1722470400000",
+        "label": "8月",
+        "fullLabel": "2024年8月",
+        "commits": 40,
+        "insertions": 1604,
+        "deletions": 645,
+        "authors": 14
+      },
+      {
+        "key": "month-1725148800000",
+        "label": "9月",
+        "fullLabel": "2024年9月",
+        "commits": 48,
+        "insertions": 4245,
+        "deletions": 2714,
+        "authors": 18
+      },
+      {
+        "key": "month-1727740800000",
+        "label": "10月",
+        "fullLabel": "2024年10月",
+        "commits": 47,
+        "insertions": 1896,
+        "deletions": 741,
+        "authors": 17
+      },
+      {
+        "key": "month-1730419200000",
+        "label": "11月",
+        "fullLabel": "2024年11月",
+        "commits": 48,
+        "insertions": 1688,
+        "deletions": 774,
+        "authors": 13
+      },
+      {
+        "key": "month-1733011200000",
+        "label": "12月",
+        "fullLabel": "2024年12月",
+        "commits": 17,
+        "insertions": 295,
+        "deletions": 136,
+        "authors": 11
+      },
+      {
+        "key": "month-1735689600000",
+        "label": "1月",
+        "fullLabel": "2025年1月",
+        "commits": 22,
+        "insertions": 3206,
+        "deletions": 7020,
+        "authors": 11
+      },
+      {
+        "key": "month-1738368000000",
+        "label": "2月",
+        "fullLabel": "2025年2月",
+        "commits": 33,
+        "insertions": 2921,
+        "deletions": 463,
+        "authors": 11
+      },
+      {
+        "key": "month-1740787200000",
+        "label": "3月",
+        "fullLabel": "2025年3月",
+        "commits": 11,
+        "insertions": 181,
+        "deletions": 126,
+        "authors": 6
+      },
+      {
+        "key": "month-1743465600000",
+        "label": "4月",
+        "fullLabel": "2025年4月",
+        "commits": 15,
+        "insertions": 485,
+        "deletions": 263,
+        "authors": 8
+      },
+      {
+        "key": "month-1746057600000",
+        "label": "5月",
+        "fullLabel": "2025年5月",
+        "commits": 13,
+        "insertions": 305,
+        "deletions": 56,
+        "authors": 7
+      },
+      {
+        "key": "month-1748736000000",
+        "label": "6月",
+        "fullLabel": "2025年6月",
+        "commits": 44,
+        "insertions": 2373,
+        "deletions": 614,
+        "authors": 16
+      },
+      {
+        "key": "month-1751328000000",
+        "label": "7月",
+        "fullLabel": "2025年7月",
+        "commits": 29,
+        "insertions": 550,
+        "deletions": 370,
+        "authors": 6
+      },
+      {
+        "key": "month-1754006400000",
+        "label": "8月",
+        "fullLabel": "2025年8月",
+        "commits": 40,
+        "insertions": 2128,
+        "deletions": 832,
+        "authors": 14
+      },
+      {
+        "key": "month-1756684800000",
+        "label": "9月",
+        "fullLabel": "2025年9月",
+        "commits": 20,
+        "insertions": 876,
+        "deletions": 2184,
+        "authors": 9
+      },
+      {
+        "key": "month-1759276800000",
+        "label": "10月",
+        "fullLabel": "2025年10月",
+        "commits": 29,
+        "insertions": 3229,
+        "deletions": 492,
+        "authors": 14
+      },
+      {
+        "key": "month-1761955200000",
+        "label": "11月",
+        "fullLabel": "2025年11月",
+        "commits": 17,
+        "insertions": 1006,
+        "deletions": 288,
+        "authors": 14
+      },
+      {
+        "key": "month-1764547200000",
+        "label": "12月",
+        "fullLabel": "2025年12月",
+        "commits": 31,
+        "insertions": 2478,
+        "deletions": 1118,
+        "authors": 14
+      },
+      {
+        "key": "month-1767225600000",
+        "label": "1月",
+        "fullLabel": "2026年1月",
+        "commits": 21,
+        "insertions": 1367,
+        "deletions": 121,
+        "authors": 11
+      },
+      {
+        "key": "month-1769904000000",
+        "label": "2月",
+        "fullLabel": "2026年2月",
+        "commits": 41,
+        "insertions": 2366,
+        "deletions": 323,
+        "authors": 22
+      },
+      {
+        "key": "month-1772323200000",
+        "label": "3月",
+        "fullLabel": "2026年3月",
+        "commits": 34,
+        "insertions": 2206,
+        "deletions": 351,
+        "authors": 16
+      },
+      {
+        "key": "month-1775001600000",
+        "label": "4月",
+        "fullLabel": "2026年4月",
+        "commits": 23,
+        "insertions": 1586,
+        "deletions": 141,
+        "authors": 7
+      },
+      {
+        "key": "month-1777593600000",
+        "label": "5月",
+        "fullLabel": "2026年5月",
+        "commits": 39,
+        "insertions": 3086,
+        "deletions": 590,
+        "authors": 16
+      },
+      {
+        "key": "month-1780272000000",
+        "label": "6月",
+        "fullLabel": "2026年6月",
+        "commits": 28,
+        "insertions": 2231,
+        "deletions": 445,
+        "authors": 8
+      },
+      {
+        "key": "month-1782864000000",
+        "label": "7月",
+        "fullLabel": "2026年7月",
+        "commits": 54,
+        "insertions": 1987,
+        "deletions": 1535,
+        "authors": 16
+      },
+      {
+        "key": "month-1785542400000",
+        "label": "8月",
+        "fullLabel": "2026年8月",
+        "commits": 75,
+        "insertions": 4187,
+        "deletions": 834,
+        "authors": 22
+      },
+      {
+        "key": "month-1788220800000",
+        "label": "9月",
+        "fullLabel": "2026年9月",
+        "commits": 58,
+        "insertions": 21237,
+        "deletions": 5543,
+        "authors": 18
+      },
+      {
+        "key": "month-1790812800000",
+        "label": "10月",
+        "fullLabel": "2026年10月",
+        "commits": 75,
+        "insertions": 7488,
+        "deletions": 7597,
+        "authors": 20
+      },
+      {
+        "key": "month-1793491200000",
+        "label": "11月",
+        "fullLabel": "2026年11月",
+        "commits": 83,
+        "insertions": 7676,
+        "deletions": 3012,
+        "authors": 13
+      },
+      {
+        "key": "month-1796083200000",
+        "label": "12月",
+        "fullLabel": "2026年12月",
+        "commits": 44,
+        "insertions": 1899,
+        "deletions": 279,
+        "authors": 3
+      }
+    ],
+    "peakKey": "month-1704067200000",
+    "peakCommits": 139,
+    "busiestDay": {
+      "date": "2026-10-08",
+      "label": "2026年10月8日",
+      "commits": 19
+    }
+  },
+  "rhythms": {
+    "weekday": [
+      477,
+      485,
+      471,
+      459,
+      395,
+      417,
+      359
+    ],
+    "hour": [
+      70,
+      22,
+      20,
+      18,
+      31,
+      77,
+      112,
+      114,
+      163,
+      159,
+      153,
+      134,
+      76,
+      83,
+      133,
+      175,
+      225,
+      260,
+      260,
+      136,
+      113,
+      206,
+      197,
+      126
+    ],
+    "weekdayLabels": [
+      "周一",
+      "周二",
+      "周三",
+      "周四",
+      "周五",
+      "周六",
+      "周日"
+    ],
+    "peakWeekday": 1,
+    "peakWeekdayLabel": "周二",
+    "peakHour": 17,
+    "peakHourCommits": 260,
+    "longestGapDays": 14,
+    "longestGapFromLabel": "2023年6月7日",
+    "longestGapToLabel": "2023年6月21日"
+  },
+  "cast": {
+    "totalAuthors": 396,
+    "top": [
+      {
+        "id": "4e910ee34a",
+        "name": "Yusuke Wada",
+        "commits": 1858,
+        "share": 0.6065948416585047,
+        "insertions": 134712,
+        "deletions": 100414,
+        "activeDays": 717,
+        "firstDateLabel": "2021年12月15日",
+        "lastDateLabel": "2026年12月14日"
+      },
+      {
+        "id": "e6b9fc7dc9",
+        "name": "Taku Amano",
+        "commits": 260,
+        "share": 0.08488410055501143,
+        "insertions": 51800,
+        "deletions": 16442,
+        "activeDays": 186,
+        "firstDateLabel": "2022年2月14日",
+        "lastDateLabel": "2026年12月3日"
+      },
+      {
+        "id": "9a98a911c3",
+        "name": "watany",
+        "commits": 53,
+        "share": 0.017303297420829252,
+        "insertions": 6159,
+        "deletions": 2164,
+        "activeDays": 46,
+        "firstDateLabel": "2023年5月10日",
+        "lastDateLabel": "2024年5月24日"
+      },
+      {
+        "id": "1b953ba953",
+        "name": "hono-kun[bot]",
+        "commits": 52,
+        "share": 0.016976820111002284,
+        "insertions": 2294,
+        "deletions": 315,
+        "activeDays": 12,
+        "firstDateLabel": "2026年11月16日",
+        "lastDateLabel": "2026年12月14日"
+      },
+      {
+        "id": "fd65fa5336",
+        "name": "EdamAmex",
+        "commits": 47,
+        "share": 0.01534443356186745,
+        "insertions": 1841,
+        "deletions": 959,
+        "activeDays": 32,
+        "firstDateLabel": "2024年10月26日",
+        "lastDateLabel": "2026年10月2日"
+      },
+      {
+        "id": "b57b4a310c",
+        "name": "ryu",
+        "commits": 31,
+        "share": 0.010120796604635978,
+        "insertions": 1441,
+        "deletions": 763,
+        "activeDays": 28,
+        "firstDateLabel": "2023年12月13日",
+        "lastDateLabel": "2026年6月9日"
+      },
+      {
+        "id": "e1a3a9c4a2",
+        "name": "Shotaro Nakamura",
+        "commits": 27,
+        "share": 0.00881488736532811,
+        "insertions": 2742,
+        "deletions": 340,
+        "activeDays": 27,
+        "firstDateLabel": "2024年1月8日",
+        "lastDateLabel": "2025年8月7日"
+      },
+      {
+        "id": "1a41ecce3e",
+        "name": "Ame_x",
+        "commits": 25,
+        "share": 0.008161932745674175,
+        "insertions": 645,
+        "deletions": 269,
+        "activeDays": 18,
+        "firstDateLabel": "2024年1月15日",
+        "lastDateLabel": "2024年7月27日"
+      },
+      {
+        "id": "880a936b76",
+        "name": "Minghe",
+        "commits": 24,
+        "share": 0.007835455435847209,
+        "insertions": 9264,
+        "deletions": 6175,
+        "activeDays": 17,
+        "firstDateLabel": "2021年12月30日",
+        "lastDateLabel": "2022年8月1日"
+      },
+      {
+        "id": "59d2c6e5f4",
+        "name": "TATSUNO “Taz” Yasuhiro",
+        "commits": 21,
+        "share": 0.0068560235063663075,
+        "insertions": 654,
+        "deletions": 307,
+        "activeDays": 16,
+        "firstDateLabel": "2024年4月13日",
+        "lastDateLabel": "2025年3月19日"
+      },
+      {
+        "id": "03dc54b2a3",
+        "name": "Kengo Watanabe",
+        "commits": 16,
+        "share": 0.005223636957231472,
+        "insertions": 1792,
+        "deletions": 52,
+        "activeDays": 7,
+        "firstDateLabel": "2024年1月21日",
+        "lastDateLabel": "2024年5月24日"
+      },
+      {
+        "id": "43b44621aa",
+        "name": "Sor4chi",
+        "commits": 16,
+        "share": 0.005223636957231472,
+        "insertions": 1426,
+        "deletions": 331,
+        "activeDays": 13,
+        "firstDateLabel": "2023年8月16日",
+        "lastDateLabel": "2025年1月25日"
+      }
+    ],
+    "busFactor": 1,
+    "busFactorShare": 0.6065948416585047,
+    "topAuthorShare": 0.6065948416585047,
+    "passersby": 292
+  },
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 3099278,
+      "files": 426,
+      "churn": 276612,
+      "share": 0.9665905897014785
+    },
+    {
+      "name": "JSON",
+      "bytes": 41475,
+      "files": 56,
+      "churn": 7894,
+      "share": 0.01293505929699395
+    },
+    {
+      "name": "Markdown",
+      "bytes": 35934,
+      "files": 19,
+      "churn": 11617,
+      "share": 0.011206954087478738
+    },
+    {
+      "name": "YAML",
+      "bytes": 26943,
+      "files": 16,
+      "churn": 2362,
+      "share": 0.008402876495211768
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1471,
+      "files": 2,
+      "churn": 6692,
+      "share": 0.00045876967392111155
+    },
+    {
+      "name": "Shell",
+      "bytes": 1162,
+      "files": 1,
+      "churn": 44,
+      "share": 0.0003623999735529107
+    },
+    {
+      "name": "其余语言",
+      "bytes": 139,
+      "files": 11,
+      "churn": 410,
+      "share": 0.00004335077136304182
+    }
+  ],
+  "hotspots": [
+    {
+      "path": "src/types.ts",
+      "touches": 135,
+      "insertions": 6321,
+      "deletions": 3522,
+      "churn": 9843,
+      "authors": 24,
+      "firstDateLabel": "2022年11月1日",
+      "lastDateLabel": "2026年11月30日"
+    },
+    {
+      "path": "src/hono.test.ts",
+      "touches": 163,
+      "insertions": 6072,
+      "deletions": 2550,
+      "churn": 8622,
+      "authors": 22,
+      "firstDateLabel": "2022年2月23日",
+      "lastDateLabel": "2026年12月11日"
+    },
+    {
+      "path": "deno_dist/types.ts",
+      "touches": 94,
+      "insertions": 3583,
+      "deletions": 3566,
+      "churn": 7149,
+      "authors": 10,
+      "firstDateLabel": "2022年11月1日",
+      "lastDateLabel": "2024年5月24日"
+    },
+    {
+      "path": "src/types.test.ts",
+      "touches": 81,
+      "insertions": 5052,
+      "deletions": 913,
+      "churn": 5965,
+      "authors": 18,
+      "firstDateLabel": "2022年11月1日",
+      "lastDateLabel": "2026年11月30日"
+    },
+    {
+      "path": "src/context.ts",
+      "touches": 242,
+      "insertions": 2850,
+      "deletions": 1948,
+      "churn": 4798,
+      "authors": 44,
+      "firstDateLabel": "2022年1月6日",
+      "lastDateLabel": "2026年12月3日"
+    },
+    {
+      "path": "package.json",
+      "touches": 737,
+      "insertions": 2285,
+      "deletions": 1910,
+      "churn": 4195,
+      "authors": 39,
+      "firstDateLabel": "2021年12月15日",
+      "lastDateLabel": "2026年12月14日"
+    },
+    {
+      "path": "src/jsx/dom/index.test.tsx",
+      "touches": 48,
+      "insertions": 3960,
+      "deletions": 174,
+      "churn": 4134,
+      "authors": 8,
+      "firstDateLabel": "2024年1月10日",
+      "lastDateLabel": "2026年12月10日"
+    },
+    {
+      "path": "README.md",
+      "touches": 149,
+      "insertions": 1851,
+      "deletions": 1739,
+      "churn": 3590,
+      "authors": 18,
+      "firstDateLabel": "2021年12月15日",
+      "lastDateLabel": "2026年10月11日"
+    }
+  ],
+  "couplings": [
+    {
+      "files": [
+        "deno_dist/context.ts",
+        "src/context.ts"
+      ],
+      "together": 109,
+      "score": 0.8650793650793651
+    },
+    {
+      "files": [
+        "deno_dist/types.ts",
+        "src/types.ts"
+      ],
+      "together": 87,
+      "score": 0.925531914893617
+    },
+    {
+      "files": [
+        "deno_dist/hono.ts",
+        "src/hono.ts"
+      ],
+      "together": 74,
+      "score": 0.891566265060241
+    },
+    {
+      "files": [
+        "src/context.test.ts",
+        "src/context.ts"
+      ],
+      "together": 66,
+      "score": 0.8354430379746836
+    },
+    {
+      "files": [
+        "deno_dist/hono-base.ts",
+        "src/hono-base.ts"
+      ],
+      "together": 62,
+      "score": 0.96875
+    }
+  ],
+  "composition": [
+    {
+      "type": "fix",
+      "label": "修复",
+      "count": 922,
+      "share": 0.3010120796604636
+    },
+    {
+      "type": "feat",
+      "label": "功能",
+      "count": 548,
+      "share": 0.17890956578517794
+    },
+    {
+      "type": "other",
+      "label": "其他",
+      "count": 530,
+      "share": 0.17303297420829253
+    },
+    {
+      "type": "chore",
+      "label": "维护",
+      "count": 333,
+      "share": 0.10871694417238002
+    },
+    {
+      "type": "refactor",
+      "label": "重构",
+      "count": 203,
+      "share": 0.0662748938948743
+    },
+    {
+      "type": "merge",
+      "label": "合并",
+      "count": 162,
+      "share": 0.05288932419196866
+    },
+    {
+      "type": "docs",
+      "label": "文档",
+      "count": 147,
+      "share": 0.047992164544564155
+    },
+    {
+      "type": "perf",
+      "label": "性能",
+      "count": 97,
+      "share": 0.031668299053215804
+    },
+    {
+      "type": "test",
+      "label": "测试",
+      "count": 63,
+      "share": 0.02056807051909892
+    },
+    {
+      "type": "ci",
+      "label": "持续集成",
+      "count": 55,
+      "share": 0.017956252040483185
+    },
+    {
+      "type": "build",
+      "label": "构建",
+      "count": 2,
+      "share": 0.000652954619653934
+    },
+    {
+      "type": "revert",
+      "label": "回滚",
+      "count": 1,
+      "share": 0.000326477309826967
+    }
+  ],
+  "motifs": [
+    {
+      "word": "types",
+      "count": 229
+    },
+    {
+      "word": "middleware",
+      "count": 188
+    },
+    {
+      "word": "jsx",
+      "count": 183
+    },
+    {
+      "word": "type",
+      "count": 154
+    },
+    {
+      "word": "context",
+      "count": 136
+    },
+    {
+      "word": "request",
+      "count": 104
+    },
+    {
+      "word": "deno",
+      "count": 95
+    },
+    {
+      "word": "hono",
+      "count": 85
+    }
+  ],
+  "observations": [
+    {
+      "id": "bus-factor",
+      "tone": "caution",
+      "title": "单麦克风时刻",
+      "value": "1 人撑起一半",
+      "body": "Yusuke Wada 完成了 61% 的提交。高产的另一面，是仓库记忆高度集中。"
+    },
+    {
+      "id": "story-genre",
+      "tone": "caution",
+      "title": "边拍边修",
+      "value": "30% 是修复",
+      "body": "修复类提交有 922 次，排在所有类型的第一位。稳定，是这个仓库反复拍摄的主题。"
+    },
+    {
+      "id": "prime-time",
+      "tone": "signal",
+      "title": "常驻时段",
+      "value": "周二 17 时",
+      "body": "按作者本地时间统计，周二 17:00 这一格最常亮起，共收到 260 次提交。"
+    },
+    {
+      "id": "co-change",
+      "tone": "delight",
+      "title": "固定搭档",
+      "value": "同框 109 次",
+      "body": "deno_dist/context.ts 与 src/context.ts 经常一起被改动，约占两者中较少触碰次数的 87%。"
+    }
+  ],
+  "narrative": {
+    "title": "《Hono》仓库纪录片",
+    "subtitle": "3,063 次提交，396 位作者，一段从 2021年12月15日 开始的时间。",
+    "logline": "由 Yusuke Wada 与另外 395 位作者共同播出，3,063 次提交，剪成五幕，约 3 分 10 秒的离线首映。",
+    "genre": "不断对焦的悬疑片",
+    "runtimeSeconds": 189,
+    "runtimeLabel": "约 3 分 10 秒",
+    "wordCount": 1069,
+    "chapters": [
+      {
+        "id": "opening",
+        "number": "片头",
+        "label": "开场",
+        "title": "第一次按下录音键",
+        "deck": "从 aa9467b 出发",
+        "sentences": [
+          "这里是 RepoRadio，仓库电台。",
+          "2021年12月15日，Yusuke Wada 按下第一次录音键，提交信息写着：“Initial commit”。",
+          "本次剪辑完整读完了全部 3,063 次提交。从第一帧到最后一帧，时间走了 5 年，3,063 次提交落在 958 个有记录的日子里。",
+          "396 位作者陆续走进这间录音棚，把自己的名字写进同一卷胶片。",
+          "先记住这个坐标：aa9467b。所有故事，都是从一串哈希开始的。"
+        ],
+        "estimatedSeconds": 34,
+        "estimatedLabel": "约 35 秒"
+      },
+      {
+        "id": "rhythm",
+        "number": "01",
+        "label": "第一幕",
+        "title": "时间的形状",
+        "deck": "每月归档，共 61 格时间",
+        "sentences": [
+          "先看时间轴。3,063 次提交一共写下 262,974 行，也删去 148,543 行。",
+          "最密集的月份是 2024年1月，一口气录下 139 次提交。",
+          "单日最高纪录出现在 2026年10月8日，一天之内提交了 19 次。",
+          "最长的静默从 2023年6月7日延续到 2023年6月21日，大约 14 天。频道没有关，只是在等下一次发射。",
+          "把时区拨回作者本地时间，周二 17:00 是最常亮起红灯的时段，共收到 260 次提交。"
+        ],
+        "estimatedSeconds": 37,
+        "estimatedLabel": "约 35 秒"
+      },
+      {
+        "id": "cast",
+        "number": "02",
+        "label": "第二幕",
+        "title": "值机名单",
+        "deck": "396 位作者，半场需要 1 人",
+        "sentences": [
+          "片尾字幕开始滚动，最先出现的是 Yusuke Wada：1,858 次提交，占全片的 61%。",
+          "紧随其后的是 Taku Amano，带来 260 次提交，watany 以 53 次跟上。",
+          "统计告诉我们，只需要 1 位作者，就能覆盖一半的提交，合计贡献了 61% 的镜头。",
+          "这既是高产，也是一条单点线索：如果主麦暂时离席，频道可能会安静很久。",
+          "另外，有 292 位作者只出现过一次，像片尾一闪而过的特别鸣谢，也真实地改变了这部电影。"
+        ],
+        "estimatedSeconds": 37,
+        "estimatedLabel": "约 35 秒"
+      },
+      {
+        "id": "terrain",
+        "number": "03",
+        "label": "第三幕",
+        "title": "代码地貌",
+        "deck": "TypeScript领衔，8 处热区",
+        "sentences": [
+          "把当前版本摊开成一张地图，占面积最大的是 TypeScript（97%）、JSON（1%）和 Markdown（1%）。",
+          "TypeScript 几乎铺满了整张地图，JSON 只在边缘留下窄窄的一条注脚。",
+          "改动最密集的角落是 src/types.ts：被 135 次提交触碰，写入 6,321 行，删去 3,522 行。",
+          "src/hono.test.ts 是第二热区，两处合计占据了本片最多的剪辑时间。",
+          "还有一条暗线：deno_dist/context.ts 与 src/context.ts 在 109 次提交里同时出现。",
+          "它们像一对总被一起点名的搭档，改动其中一个，往往也会牵动另一个。"
+        ],
+        "estimatedSeconds": 41,
+        "estimatedLabel": "约 40 秒"
+      },
+      {
+        "id": "epilogue",
+        "number": "终幕",
+        "label": "片尾",
+        "title": "未完待续",
+        "deck": "不断对焦的悬疑片，数据截至 2026年12月14日",
+        "sentences": [
+          "翻到片尾的统计页：修复类提交以 922 次、30% 占据首位，功能类以 548 次紧随其后。",
+          "如果一定要给这部片子归类，它更像一部不断对焦的悬疑片。",
+          "每一次修补都在追问上一幕哪里不对，直到画面重新对上焦。",
+          "目前最新的标签是 @hono/deno@1.0.5，像一枚盖在胶片盒上的邮戳；片尾列出了最近的 12 个标签。",
+          "数据截至 2026年12月14日，当前 HEAD 停在 aa9467b。Hono 的故事先播到这里；下一次提交，就是下一集。",
+          "这里是 RepoRadio，感谢收听。"
+        ],
+        "estimatedSeconds": 41,
+        "estimatedLabel": "约 40 秒"
+      }
+    ]
+  }
+}

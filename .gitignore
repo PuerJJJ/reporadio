@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+coverage/
+.vite/
+site/dist/
+site/.vite/
+tests/.tmp/
+*.tsbuildinfo

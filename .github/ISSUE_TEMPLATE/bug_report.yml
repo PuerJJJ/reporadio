@@ -1,0 +1,63 @@
+name: Bug 报告
+description: 成片、CLI、数据口径或官网出现了与预期不符的行为
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先移除任何真实私有仓库的敏感信息与凭据；安全问题请使用仓库的 Security → Report a vulnerability 私密报告。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 一句话说清楚你看到的实际行为。
+      placeholder: 在手机上点击「听这一幕」后，播放器停在待机状态。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期待发生什么
+      placeholder: 应该从这一幕的第一句开始朗读并高亮当前句。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 命令行、输入仓库特征（大小、语言、是否截断）、浏览器版本与关键点击步骤。
+      placeholder: |
+        1. npx github:PuerJJJ/reporadio . --title Demo -o demo.html
+        2. 在 Chrome 143 / macOS 上打开 demo.html
+        3. 点击「开始收听」
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      placeholder: macOS 15 · Node 22 · pnpm 10 · Chrome 143
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及区域
+      options:
+        - 成片界面 / 朗读 / 海报
+        - CLI / 打包 / 安装
+        - 数据口径 / 旁白
+        - 官网 / 演示
+        - 文档 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志、截图或 JSON 片段
+      description: 可选。请遮蔽私有信息；`REPORADIO_DEBUG=1` 可以打印堆栈。
+      render: text
+    validations:
+      required: false

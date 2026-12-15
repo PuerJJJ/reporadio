@@ -1,0 +1,77 @@
+{
+  "name": "reporadio",
+  "version": "0.1.0",
+  "description": "把任意 Git 仓库剪成一部可听、可读、可带走的离线纪录片。",
+  "type": "module",
+  "main": "./dist/index.js",
+  "packageManager": "pnpm@10.33.0",
+  "license": "MIT",
+  "author": "hanjz <https://github.com/PuerJJJ>",
+  "homepage": "https://puerjjj.github.io/reporadio/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PuerJJJ/reporadio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PuerJJJ/reporadio/issues"
+  },
+  "keywords": [
+    "git",
+    "documentary",
+    "cli",
+    "visualization",
+    "tts",
+    "local-first",
+    "offline",
+    "developer-tools"
+  ],
+  "bin": {
+    "reporadio": "bin/reporadio.mjs"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "clean": "node scripts/clean-dist.mjs",
+    "build": "pnpm run clean && pnpm run build:cli && pnpm run build:report",
+    "build:report": "vite build --config vite.report.config.ts",
+    "build:cli": "tsup",
+    "build:site": "pnpm --filter @reporadio/site build",
+    "build:all": "pnpm run build && pnpm run build:site",
+    "dev:site": "pnpm --filter @reporadio/site dev",
+    "typecheck": "tsc --noEmit",
+    "typecheck:site": "tsc -p site/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:browser": "node scripts/test-browser.mjs",
+    "demo:build": "node scripts/build-demo.mjs",
+    "check": "pnpm run typecheck && pnpm run typecheck:site && pnpm run test",
+    "prepack": "pnpm run build"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.8",
+    "@fontsource-variable/geist-mono": "^5.2.8",
+    "@phosphor-icons/react": "^2.1.10",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "playwright": "1.57.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}

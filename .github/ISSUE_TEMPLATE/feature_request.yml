@@ -1,0 +1,36 @@
+name: 功能与旁白建议
+description: 新的镜头、语言、导出物、数据维度或交互想法
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想让 RepoRadio 多讲哪一种仓库故事？
+      description: 请从使用场景出发，而不是先指定实现方式。
+      placeholder: 我想给一个以文档为主的仓库做成片，但它没有代码语言，第三幕目前会说「没有可识别文件」，希望有更适合文档仓库的镜头。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法
+      description: 它可以发生在哪一幕？需要哪些数据？如何保持本地、离线与确定性？
+    validations:
+      required: false
+  - type: textarea
+    id: sample
+    attributes:
+      label: 真实例子（可选）
+      description: 公开仓库或最小 Git 夹具，越具体越好。请勿贴私有数据。
+    validations:
+      required: false
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 原则确认
+      options:
+        - label: 这个想法不依赖云端 API、模型或账号，可以保持离线与确定性。
+          required: false
+        - label: 我愿意在有余力时参与实现或测试。
+          required: false
